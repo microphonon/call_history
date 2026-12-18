@@ -1,4 +1,4 @@
-# Modify CWOps call history file
+# Modify CWops call history file
 
 This repository contains a simple bash script `cwops.sh` to add QTH data to the CWops [call history files](https://n1mmwp.hamdocs.com/mmfiles/categories/callhistory/) that can be downloaded from the N1MM website. These files are very useful in the weekly CWT operating events. Recent updates to the CWops call history files, however, no longer contain QTH information. The last file with this data appears to have been
 CWOPS_4028-BBB.txt that was created on 3 November 2026. 
