@@ -8,15 +8,15 @@
 #                 (First line is copied through untouched)
 #   Output file : New file has missing QTH data appended
 #                 (CRLF line endings)
-#   Dec 2026 WB2FKO with assistance from claud.ai
+#   Dec 2026 WB2FKO with assistance from claude.ai
 
 first="$1"
 second="$2"
 out="$3"
 
-[ -z "$first" ]  && read -r -p "First file (complete data): " first
-[ -z "$second" ] && read -r -p "Second file (to be updated): " second
-[ -z "$out" ]    && read -r -p "Output file name: " out
+[ -z "$first" ]  && read -r -p "Old file with QTH data: " first
+[ -z "$second" ] && read -r -p "Newer file missing QTH data: " second
+[ -z "$out" ]    && read -r -p "Merged file name: " out
 
 for f in "$first" "$second"; do
     if [ ! -f "$f" ]; then
